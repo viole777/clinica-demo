@@ -3,87 +3,107 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clínica Vitta — Saúde com cuidado (demonstração)</title>
+<title>Clínica Vitta — Saúde com precisão (demonstração)</title>
 <meta name="description" content="Landing page de demonstração para clínica médica. Agende sua consulta pelo WhatsApp.">
-<meta property="og:title" content="Clínica Vitta — Saúde com cuidado">
+<meta property="og:title" content="Clínica Vitta — Saúde com precisão">
 <meta property="og:description" content="Consultas, exames e acompanhamento em um só lugar.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#122b2a; --teal:#0e6b63; --teal-dark:#0a4f49; --mint:#e7f3f0;
-  --sand:#faf7f1; --gold:#c9a227; --muted:#5b6f6d; --radius:18px;
-}
+:root{--ink:#111;--paper:#fff;--accent:#0e6b63;--muted:#666;--line:#111}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
-h1,h2,h3{font-family:'Fraunces',serif;line-height:1.15}
+body{font-family:'Inter',Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.demo-bar{background:var(--ink);color:#fff;text-align:center;font-size:.82rem;padding:8px 16px;letter-spacing:.02em}
-header{position:sticky;top:0;background:rgba(250,247,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e5ded0;z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-.logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.45rem;color:var(--teal-dark)}
-.logo span{color:var(--gold)}
-.nav-links{display:flex;gap:28px;font-weight:500;font-size:.95rem}
-.nav-links a:hover{color:var(--teal)}
-.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:600;padding:13px 26px;border-radius:999px;transition:background .2s,transform .2s}
-.btn:hover{background:var(--teal-dark);transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--teal-dark);border:2px solid var(--teal)}
-.btn.ghost:hover{background:var(--mint)}
-.hero{padding:84px 0 72px;background:radial-gradient(900px 480px at 85% -10%,#d9ede7 0%,transparent 60%),var(--sand)}
-.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--teal)}
-.hero h1{font-size:clamp(2.4rem,5.4vw,3.9rem);margin:14px 0 18px;max-width:15ch}
-.hero p{font-size:1.13rem;color:var(--muted);max-width:52ch}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.hero-stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:52px}
-.stat b{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--teal-dark);display:block}
-.stat span{color:var(--muted);font-size:.9rem}
-section{padding:76px 0}
-.section-head{max-width:640px;margin-bottom:44px}
-.section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:10px 0 12px}
-.section-head p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#fff;border:1px solid #e8e1d2;border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,43,42,.10)}
-.card .icon{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
-.card h3{font-size:1.22rem;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.95rem}
-.about{background:var(--ink);color:#eef5f3}
-.about .section-head p{color:#b9cdc9}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
-.about ul{list-style:none;margin-top:22px;display:grid;gap:14px}
-.about li{padding-left:30px;position:relative}
-.about li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
-.hours{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:30px}
-.hours h3{margin-bottom:16px}
-.hours p{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:.96rem}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.demo-bar{background:var(--ink);color:#fff;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:9px 32px;display:flex;justify-content:space-between}
+header{border-bottom:2px solid var(--line)}
+.nav{display:flex;align-items:baseline;justify-content:space-between;padding:22px 0}
+.logo{font-weight:800;font-size:1.5rem;letter-spacing:-.03em}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:36px;font-size:.92rem;font-weight:500}
+.nav-links a{border-bottom:2px solid transparent;padding-bottom:2px}
+.nav-links a:hover{border-color:var(--accent);color:var(--accent)}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:600;padding:14px 30px;font-size:.95rem;transition:background .15s}
+.btn:hover{background:var(--accent)}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:var(--ink)}
+.btn.outline{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.outline:hover{background:var(--ink);color:#fff}
+.hero{padding:88px 0 0}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.kicker{grid-column:1/4;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);padding-top:14px}
+.hero h1{grid-column:4/13;font-size:clamp(2.8rem,6.4vw,5.2rem);font-weight:800;letter-spacing:-.04em;line-height:.98}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-sub{grid-column:4/10;font-size:1.18rem;color:var(--muted);margin-top:30px;max-width:54ch}
+.hero-cta{grid-column:4/13;display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero-meta{margin-top:76px;border-top:2px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.hero-meta div{padding:22px 24px 26px 0;border-right:1px solid #ddd}
+.hero-meta div:last-child{border-right:none}
+.hero-meta b{font-size:1.65rem;font-weight:800;letter-spacing:-.02em;display:block}
+.hero-meta span{color:var(--muted);font-size:.88rem}
+section{padding:88px 0 0}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;border-top:2px solid var(--line);padding-top:26px;margin-bottom:52px}
+.sec-num{grid-column:1/4;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.sec-head h2{grid-column:4/11;font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.02}
+.sec-head p{grid-column:4/10;color:var(--muted);margin-top:14px;font-size:1.05rem}
+.spec-list{border-top:1px solid #ddd}
+.spec{display:grid;grid-template-columns:80px 1fr 1.4fr 40px;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid #ddd;transition:background .15s,padding-left .15s}
+.spec:hover{background:#f4f8f7;padding-left:12px}
+.spec .n{font-weight:700;color:var(--accent);font-size:.9rem}
+.spec h3{font-size:1.45rem;font-weight:700;letter-spacing:-.02em}
+.spec p{color:var(--muted)}
+.spec .arrow{font-size:1.3rem;text-align:right}
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.about-text{grid-column:4/9;font-size:1.12rem}
+.about-text p+p{margin-top:18px}
+.about-text strong{color:var(--accent)}
+.hours{grid-column:9/13;border:2px solid var(--line);padding:28px;height:fit-content}
+.hours h3{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.hours p{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e3e3e3;font-size:.95rem}
 .hours p:last-child{border-bottom:none}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.step{padding:28px;border-radius:var(--radius);background:var(--mint)}
-.step b{font-family:'Fraunces',serif;font-size:2rem;color:var(--teal);display:block;margin-bottom:8px}
-.cta{background:linear-gradient(135deg,var(--teal) 0%,var(--teal-dark) 100%);color:#fff;text-align:center;border-radius:28px;padding:64px 28px}
-.cta h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
-.cta p{color:#d3e8e3;max-width:48ch;margin:0 auto 30px}
-.cta .btn{background:#fff;color:var(--teal-dark)}
-footer{padding:44px 0 54px;color:var(--muted);font-size:.92rem}
-.footer-grid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
-.whats{position:fixed;right:20px;bottom:20px;background:#22c15e;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.22);z-index:20}
-.whats:hover{background:#1da851}
-@media(max-width:760px){
+.hours b{font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--line)}
+.step{padding:34px 30px 40px;border-right:1px solid #ddd}
+.step:last-child{border-right:none}
+.step b{font-size:3.4rem;font-weight:800;letter-spacing:-.04em;color:var(--accent);display:block;line-height:1;margin-bottom:20px}
+.step h3{font-size:1.2rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.96rem}
+.cta{margin-top:88px;background:var(--ink);color:#fff;padding:84px 0}
+.cta-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
+.cta h2{grid-column:1/9;font-size:clamp(2.4rem,5vw,4rem);font-weight:800;letter-spacing:-.035em;line-height:1}
+.cta h2 em{font-style:normal;color:#35c4b5}
+.cta-side{grid-column:9/13}
+.cta-side p{color:#bbb;margin-bottom:26px}
+.cta .btn{background:#fff;color:var(--ink)}
+.cta .btn:hover{background:#35c4b5;color:#fff}
+footer{padding:36px 0 48px;font-size:.9rem;color:var(--muted)}
+.footer-grid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;border-top:1px solid #ddd;padding-top:28px}
+footer .logo{color:var(--ink);font-size:1.2rem}
+.whats{position:fixed;right:24px;bottom:24px;background:var(--accent);color:#fff;font-weight:700;padding:15px 26px;box-shadow:6px 6px 0 var(--ink);z-index:20}
+.whats:hover{background:var(--ink);box-shadow:6px 6px 0 var(--accent)}
+@media(max-width:860px){
+  .wrap{padding:0 20px}
   .nav-links{display:none}
-  .about-grid{grid-template-columns:1fr}
-  .hero{padding:56px 0 52px}
-  section{padding:56px 0}
+  .kicker,.hero h1,.hero-sub,.hero-cta,.sec-num,.sec-head h2,.sec-head p,.about-text,.hours,.cta h2,.cta-side{grid-column:1/13}
+  .hero{padding-top:52px}
+  .hero-meta{grid-template-columns:repeat(2,1fr)}
+  .hero-meta div{border-bottom:1px solid #ddd}
+  .spec{grid-template-columns:44px 1fr 28px}
+  .spec p{grid-column:2/3}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:none;border-bottom:1px solid #ddd}
+  .step:last-child{border-bottom:none}
+  section{padding-top:60px}
 }
 </style>
 </head>
 <body>
-<div class="demo-bar">Página de demonstração — clínica fictícia criada para portfólio</div>
+<div class="demo-bar"><span>Demonstração</span><span>Clínica fictícia — portfólio</span></div>
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#">Clínica <span>Vitta</span></a>
+    <a class="logo" href="#">Clínica Vitta<span>.</span></a>
     <nav class="nav-links">
       <a href="#especialidades">Especialidades</a>
       <a href="#sobre">Sobre</a>
@@ -97,69 +117,69 @@ footer{padding:44px 0 54px;color:var(--muted);font-size:.92rem}
 <main>
   <div class="hero">
     <div class="wrap">
-      <p class="eyebrow">Saúde com cuidado, perto de você</p>
-      <h1>Consultas e exames sem fila, sem complicação.</h1>
-      <p>Atendimento humanizado, agendamento pelo WhatsApp em minutos e acompanhamento contínuo da sua saúde, tudo em um só lugar.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#agendamento">Agendar pelo WhatsApp</a>
-        <a class="btn ghost" href="#especialidades">Ver especialidades</a>
+      <div class="hero-grid">
+        <p class="kicker">Saúde — Valparaíso de Goiás</p>
+        <h1>Consultas e exames. <em>Sem fila.</em> Sem complicação.</h1>
+        <p class="hero-sub">Atendimento humanizado, agendamento pelo WhatsApp em minutos e acompanhamento contínuo da sua saúde. Tudo em um só lugar.</p>
+        <div class="hero-cta">
+          <a class="btn accent" href="#agendamento">Agendar pelo WhatsApp</a>
+          <a class="btn outline" href="#especialidades">Especialidades</a>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><b>+12</b><span>especialidades médicas</span></div>
-        <div class="stat"><b>Seg–Sáb</b><span>horários flexíveis</span></div>
-        <div class="stat"><b>Convênios</b><span>e particular</span></div>
+      <div class="hero-meta">
+        <div><b>12+</b><span>especialidades médicas</span></div>
+        <div><b>Seg–Sáb</b><span>horários flexíveis</span></div>
+        <div><b>2 min</b><span>para agendar online</span></div>
+        <div><b>Convênios</b><span>e atendimento particular</span></div>
       </div>
     </div>
   </div>
 
   <section id="especialidades">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Especialidades</p>
-        <h2>Cuidado completo para você e sua família</h2>
+      <div class="sec-head">
+        <p class="sec-num">01 — Especialidades</p>
+        <h2>Cuidado completo, do check-up ao tratamento.</h2>
         <p>Equipe multidisciplinar para prevenção, diagnóstico e tratamento, com encaminhamento rápido entre especialidades.</p>
       </div>
-      <div class="grid">
-        <article class="card"><div class="icon">🩺</div><h3>Clínica Geral</h3><p>Check-up, prevenção e acompanhamento contínuo da sua saúde.</p></article>
-        <article class="card"><div class="icon">❤️</div><h3>Cardiologia</h3><p>Avaliação do coração, pressão arterial e exames cardiológicos.</p></article>
-        <article class="card"><div class="icon">👶</div><h3>Pediatria</h3><p>Acompanhamento do crescimento e da saúde das crianças.</p></article>
-        <article class="card"><div class="icon">🦴</div><h3>Ortopedia</h3><p>Dores, lesões e reabilitação do sistema musculoesquelético.</p></article>
-        <article class="card"><div class="icon">🧪</div><h3>Exames Laboratoriais</h3><p>Coleta no local e resultado online, sem precisar se deslocar.</p></article>
-        <article class="card"><div class="icon">🧠</div><h3>Saúde Mental</h3><p>Psicologia e psiquiatria com acolhimento e sigilo absoluto.</p></article>
+      <div class="spec-list">
+        <a class="spec" href="#agendamento"><span class="n">01</span><h3>Clínica Geral</h3><p>Check-up, prevenção e acompanhamento contínuo da sua saúde.</p><span class="arrow">→</span></a>
+        <a class="spec" href="#agendamento"><span class="n">02</span><h3>Cardiologia</h3><p>Avaliação do coração, pressão arterial e exames cardiológicos.</p><span class="arrow">→</span></a>
+        <a class="spec" href="#agendamento"><span class="n">03</span><h3>Pediatria</h3><p>Acompanhamento do crescimento e da saúde das crianças.</p><span class="arrow">→</span></a>
+        <a class="spec" href="#agendamento"><span class="n">04</span><h3>Ortopedia</h3><p>Dores, lesões e reabilitação do sistema musculoesquelético.</p><span class="arrow">→</span></a>
+        <a class="spec" href="#agendamento"><span class="n">05</span><h3>Exames Laboratoriais</h3><p>Coleta no local e resultado online, sem precisar se deslocar.</p><span class="arrow">→</span></a>
+        <a class="spec" href="#agendamento"><span class="n">06</span><h3>Saúde Mental</h3><p>Psicologia e psiquiatria com acolhimento e sigilo absoluto.</p><span class="arrow">→</span></a>
       </div>
     </div>
   </section>
 
-  <section class="about" id="sobre">
-    <div class="wrap about-grid">
-      <div>
-        <div class="section-head">
-          <p class="eyebrow" style="color:var(--gold)">Sobre a clínica</p>
-          <h2>Tradição em cuidar de pessoas</h2>
-          <p>Estrutura moderna, equipe experiente e um compromisso simples: tratar cada paciente pelo nome, não pelo número da senha.</p>
-        </div>
-        <ul>
-          <li>Agendamento online e confirmação pelo WhatsApp</li>
-          <li>Prontuário digital e histórico sempre acessível</li>
-          <li>Estacionamento no local e fácil acesso</li>
-          <li>Atendimento por convênios e particular</li>
-        </ul>
+  <section id="sobre">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-num">02 — Sobre</p>
+        <h2>Tradição em cuidar de pessoas.</h2>
       </div>
-      <div class="hours">
-        <h3>Horários de funcionamento</h3>
-        <p><span>Segunda a sexta</span><span>07h – 19h</span></p>
-        <p><span>Sábado</span><span>08h – 12h</span></p>
-        <p><span>Domingo</span><span>Fechado</span></p>
-        <p><span>Coleta de exames</span><span>07h – 11h</span></p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Estrutura moderna, equipe experiente e um compromisso simples: <strong>tratar cada paciente pelo nome</strong>, não pelo número da senha.</p>
+          <p>Agendamento online com confirmação pelo WhatsApp, prontuário digital sempre acessível, estacionamento no local e atendimento por convênios e particular.</p>
+        </div>
+        <aside class="hours">
+          <h3>Horários</h3>
+          <p><span>Segunda a sexta</span><b>07h – 19h</b></p>
+          <p><span>Sábado</span><b>08h – 12h</b></p>
+          <p><span>Domingo</span><b>Fechado</b></p>
+          <p><span>Coleta de exames</span><b>07h – 11h</b></p>
+        </aside>
       </div>
     </div>
   </section>
 
   <section id="agendamento">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Agendamento</p>
-        <h2>Marcar sua consulta leva menos de 2 minutos</h2>
+      <div class="sec-head">
+        <p class="sec-num">03 — Agendamento</p>
+        <h2>Marcar sua consulta leva menos de dois minutos.</h2>
       </div>
       <div class="steps">
         <div class="step"><b>1</b><h3>Escolha a especialidade</h3><p>Veja as áreas atendidas e escolha o profissional.</p></div>
@@ -169,21 +189,21 @@ footer{padding:44px 0 54px;color:var(--muted);font-size:.92rem}
     </div>
   </section>
 
-  <section id="contato" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta">
-        <h2>Sua saúde não pode esperar</h2>
+  <div class="cta" id="contato">
+    <div class="wrap cta-grid">
+      <h2>Sua saúde <em>não pode</em> esperar.</h2>
+      <div class="cta-side">
         <p>Fale com nossa equipe agora e garanta seu horário ainda esta semana.</p>
-        <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp →</a>
       </div>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer>
   <div class="wrap footer-grid">
     <div>
-      <p class="logo">Clínica <span>Vitta</span></p>
+      <p class="logo">Clínica Vitta<span>.</span></p>
       <p>Endereço fictício, 123 — Centro</p>
     </div>
     <div>

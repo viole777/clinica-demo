@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Vitta — Saúde com cuidado (demonstração)</title>
+<meta name="description" content="Landing page de demonstração para clínica médica. Agende sua consulta pelo WhatsApp.">
+<meta property="og:title" content="Clínica Vitta — Saúde com cuidado">
+<meta property="og:description" content="Consultas, exames e acompanhamento em um só lugar.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#122b2a; --teal:#0e6b63; --teal-dark:#0a4f49; --mint:#e7f3f0;
+  --sand:#faf7f1; --gold:#c9a227; --muted:#5b6f6d; --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.demo-bar{background:var(--ink);color:#fff;text-align:center;font-size:.82rem;padding:8px 16px;letter-spacing:.02em}
+header{position:sticky;top:0;background:rgba(250,247,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e5ded0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.45rem;color:var(--teal-dark)}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:28px;font-weight:500;font-size:.95rem}
+.nav-links a:hover{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:600;padding:13px 26px;border-radius:999px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--teal-dark);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--teal-dark);border:2px solid var(--teal)}
+.btn.ghost:hover{background:var(--mint)}
+.hero{padding:84px 0 72px;background:radial-gradient(900px 480px at 85% -10%,#d9ede7 0%,transparent 60%),var(--sand)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--teal)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.9rem);margin:14px 0 18px;max-width:15ch}
+.hero p{font-size:1.13rem;color:var(--muted);max-width:52ch}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:52px}
+.stat b{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--teal-dark);display:block}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:76px 0}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:10px 0 12px}
+.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #e8e1d2;border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,43,42,.10)}
+.card .icon{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
+.card h3{font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.about{background:var(--ink);color:#eef5f3}
+.about .section-head p{color:#b9cdc9}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.about ul{list-style:none;margin-top:22px;display:grid;gap:14px}
+.about li{padding-left:30px;position:relative}
+.about li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.hours{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:30px}
+.hours h3{margin-bottom:16px}
+.hours p{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:.96rem}
+.hours p:last-child{border-bottom:none}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.step{padding:28px;border-radius:var(--radius);background:var(--mint)}
+.step b{font-family:'Fraunces',serif;font-size:2rem;color:var(--teal);display:block;margin-bottom:8px}
+.cta{background:linear-gradient(135deg,var(--teal) 0%,var(--teal-dark) 100%);color:#fff;text-align:center;border-radius:28px;padding:64px 28px}
+.cta h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
+.cta p{color:#d3e8e3;max-width:48ch;margin:0 auto 30px}
+.cta .btn{background:#fff;color:var(--teal-dark)}
+footer{padding:44px 0 54px;color:var(--muted);font-size:.92rem}
+.footer-grid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.whats{position:fixed;right:20px;bottom:20px;background:#22c15e;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.22);z-index:20}
+.whats:hover{background:#1da851}
+@media(max-width:760px){
+  .nav-links{display:none}
+  .about-grid{grid-template-columns:1fr}
+  .hero{padding:56px 0 52px}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Página de demonstração — clínica fictícia criada para portfólio</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Clínica <span>Vitta</span></a>
+    <nav class="nav-links">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#agendamento">Agendamento</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="#agendamento">Agendar consulta</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Saúde com cuidado, perto de você</p>
+      <h1>Consultas e exames sem fila, sem complicação.</h1>
+      <p>Atendimento humanizado, agendamento pelo WhatsApp em minutos e acompanhamento contínuo da sua saúde, tudo em um só lugar.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#agendamento">Agendar pelo WhatsApp</a>
+        <a class="btn ghost" href="#especialidades">Ver especialidades</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>+12</b><span>especialidades médicas</span></div>
+        <div class="stat"><b>Seg–Sáb</b><span>horários flexíveis</span></div>
+        <div class="stat"><b>Convênios</b><span>e particular</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="especialidades">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Especialidades</p>
+        <h2>Cuidado completo para você e sua família</h2>
+        <p>Equipe multidisciplinar para prevenção, diagnóstico e tratamento, com encaminhamento rápido entre especialidades.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="icon">🩺</div><h3>Clínica Geral</h3><p>Check-up, prevenção e acompanhamento contínuo da sua saúde.</p></article>
+        <article class="card"><div class="icon">❤️</div><h3>Cardiologia</h3><p>Avaliação do coração, pressão arterial e exames cardiológicos.</p></article>
+        <article class="card"><div class="icon">👶</div><h3>Pediatria</h3><p>Acompanhamento do crescimento e da saúde das crianças.</p></article>
+        <article class="card"><div class="icon">🦴</div><h3>Ortopedia</h3><p>Dores, lesões e reabilitação do sistema musculoesquelético.</p></article>
+        <article class="card"><div class="icon">🧪</div><h3>Exames Laboratoriais</h3><p>Coleta no local e resultado online, sem precisar se deslocar.</p></article>
+        <article class="card"><div class="icon">🧠</div><h3>Saúde Mental</h3><p>Psicologia e psiquiatria com acolhimento e sigilo absoluto.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-head">
+          <p class="eyebrow" style="color:var(--gold)">Sobre a clínica</p>
+          <h2>Tradição em cuidar de pessoas</h2>
+          <p>Estrutura moderna, equipe experiente e um compromisso simples: tratar cada paciente pelo nome, não pelo número da senha.</p>
+        </div>
+        <ul>
+          <li>Agendamento online e confirmação pelo WhatsApp</li>
+          <li>Prontuário digital e histórico sempre acessível</li>
+          <li>Estacionamento no local e fácil acesso</li>
+          <li>Atendimento por convênios e particular</li>
+        </ul>
+      </div>
+      <div class="hours">
+        <h3>Horários de funcionamento</h3>
+        <p><span>Segunda a sexta</span><span>07h – 19h</span></p>
+        <p><span>Sábado</span><span>08h – 12h</span></p>
+        <p><span>Domingo</span><span>Fechado</span></p>
+        <p><span>Coleta de exames</span><span>07h – 11h</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="agendamento">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Agendamento</p>
+        <h2>Marcar sua consulta leva menos de 2 minutos</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Escolha a especialidade</h3><p>Veja as áreas atendidas e escolha o profissional.</p></div>
+        <div class="step"><b>2</b><h3>Chame no WhatsApp</h3><p>Envie seu nome e o melhor horário para você.</p></div>
+        <div class="step"><b>3</b><h3>Receba a confirmação</h3><p>Confirmamos na hora e lembramos você na véspera.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Sua saúde não pode esperar</h2>
+        <p>Fale com nossa equipe agora e garanta seu horário ainda esta semana.</p>
+        <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <p class="logo">Clínica <span>Vitta</span></p>
+      <p>Endereço fictício, 123 — Centro</p>
+    </div>
+    <div>
+      <p>contato@clinicavitta.exemplo</p>
+      <p>(00) 0000-0000</p>
+    </div>
+    <p>Página de demonstração para portfólio.<br>Clínica fictícia, sem vínculo com empresa real.</p>
+  </div>
+</footer>
+
+<a class="whats" href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
